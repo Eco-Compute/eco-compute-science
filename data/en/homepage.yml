@@ -356,6 +356,11 @@ organisers:
         link : "https://www.microsoft.com/en-us/research/people/fkazhamiaka/"
         image : "images/teams/fiodar-kazhamiaka.webp"
 
+      - name : "Prof. Dr. Kerstin Eder"
+        affiliation : "University of Bristol"
+        link : "https://research-information.bris.ac.uk/en/persons/kerstin-i-eder"
+        image : "images/teams/kerstin-eder.webp"
+
 
 ############################# get involved #########################
 cta:
