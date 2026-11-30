@@ -361,6 +361,12 @@ organisers:
         link : "https://research-information.bris.ac.uk/en/persons/kerstin-i-eder"
         image : "images/teams/kerstin-eder.webp"
 
+      - name : "Lisa Gutermuth"
+        role : "Senior Program Officer"
+        affiliation : "Mozilla Foundation"
+        link : "https://www.mozillafoundation.org"
+        image : "images/teams/lisa-gutermuth.webp"
+
 
 ############################# get involved #########################
 cta:
