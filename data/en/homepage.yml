@@ -367,6 +367,11 @@ organisers:
         link : "https://www.mozillafoundation.org"
         image : "images/teams/lisa-gutermuth.webp"
 
+      - name : "Prof. Dr. Tilmann Rabl"
+        affiliation : "Hasso-Plattner-Institut"
+        link : "https://hpi.de/en/database-group/people/prof-dr-tilmann-rabl/"
+        image : "images/teams/tilmann-rabl.webp"
+
 
 ############################# get involved #########################
 cta:
